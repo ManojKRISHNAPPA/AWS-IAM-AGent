@@ -1,0 +1,8 @@
+streamlit
+boto3
+langchain
+langchain-openai
+langgraph
+pydantic
+psycopg2-binary
+python-dotenv
